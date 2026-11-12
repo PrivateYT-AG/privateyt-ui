@@ -333,6 +333,7 @@ summary:active {
   z-index: 50;
   pointer-events: none;
   visibility: hidden;
+  opacity: 0;
   width: max-content;
   height: max-content;
   min-width: 1.5rem;
@@ -347,7 +348,7 @@ summary:active {
   left: 50%;
   transform: translateX(-50%) scale(0);
   transform-origin: bottom;
-  transition: transform 0.3s ease, visibility 0.3s ease;
+  transition: transform 0.3s ease, visibility 0.3s ease, opacity 0.3s ease;
 }
 .tooltip-text.bottom {
   transform-origin: top;
@@ -355,6 +356,7 @@ summary:active {
 }
 .tooltip:hover .tooltip-text {
   visibility: visible;
+  opacity: 1;
   transform: translateX(-50%) scale(1);
 }
 button {
