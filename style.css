@@ -347,7 +347,7 @@ summary:active {
   position: absolute;
   bottom: 100%;
   left: 50%;
-  transform: translateX(-50%) scale(0.8);
+  transform: translateX(-50%) scale(0.9);
   transform-origin: bottom;
   transition: transform 0.2s ease, visibility 0.2s ease, opacity 0.2s ease;
 }
