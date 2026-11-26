@@ -101,7 +101,7 @@ header {
   top: 0;
   gap: 1rem;
   border-bottom: var(--borders);
-  padding: 1rem 2rem;
+  padding: 16px 32px;
 }
 header > .left-side {
   display: flex;
@@ -117,13 +117,13 @@ header > .right-side {
 }
 header button {
   background-color: unset;
-  padding: 0.25rem 0.5rem;
+  padding: 4px 8px;
 }
 header button:active {
   transform: none !important;
 }
 header .link-button {
-  padding: 0.25rem 0.5rem;
+  padding: 4px 8px;
 }
 .right-side .dropdown-menu {
   left: unset;
@@ -131,7 +131,7 @@ header .link-button {
 }
 .width-fixed {
   margin: 2rem auto;
-  padding: 1rem;
+  padding: 16px;
   width: calc(100% - 4rem);
   background-color: var(--bg-color-secondary);
   border: var(--borders);
@@ -144,7 +144,7 @@ header .link-button {
   max-width: 1024px;
 }
 main {
-  padding: 2rem;
+  padding: 32px;
   flex-grow: 1;
   overflow-wrap: break-word;
 }
@@ -161,23 +161,23 @@ h1, h2, h3, h4, h5, h6 {
 }
 h1 {
   font-size: 1.5rem;
-  padding: 0.5rem 0;
+  padding: 8px 0;
   border-bottom: var(--borders);
   margin: 0;
 }
 h2 {
   font-size: 1.25rem;
-  padding: 0.5rem 0;
+  padding: 8px 0;
   border-bottom: var(--borders);
   margin: 0;
 }
 h3 {
   font-size: 1.125rem;
-  padding: 0.5rem 0;
+  padding: 8px 0;
   margin: 0;
 }
 h4, h5, h6 {
-  padding: 0.5rem 0;
+  padding: 8px 0;
   margin: 0;
 }
 a {
@@ -207,7 +207,7 @@ a.logo-text {
 footer {
   background-color: var(--bg-color-secondary);
   border-top: var(--borders);
-  padding: 1rem 2rem;
+  padding: 16px 32px;
 }
 .social-links {
   margin: 0;
@@ -226,13 +226,13 @@ details {
   border: var(--borders);
   border-radius: 8px;
   overflow: hidden;
-  height: 2.5rem;
+  height: 40px;
 }
 details[open] {
   height: auto;
 }
 details::details-content {
-  padding: 0 1rem;
+  padding: 0 16px;
 }
 details[open] summary::before {
   transform: rotate(90deg);
@@ -246,7 +246,7 @@ details:last-child {
 summary {
   cursor: pointer;
   list-style: none;
-  padding: 0.5rem;
+  padding: 8px;
   transition: background-color 0.2s ease-out;
   border-bottom: var(--borders);
   background-color: var(--bg-color-secondary);
@@ -338,7 +338,7 @@ summary:active {
   width: max-content;
   height: max-content;
   min-width: 1.5rem;
-  padding: 0.25rem 0.5rem;
+  padding: 4px 8px;
   border-radius: 8px;
   border: var(--borders);
   text-align: center;
@@ -364,7 +364,7 @@ button {
   font: inherit;
   font-size: 0.875rem;
   line-height: inherit;
-  padding: 0.5rem;
+  padding: 8px;
   color: var(--text-color);
   background-color: var(--bg-color-teritary);
   border: var(--borders);
@@ -396,7 +396,7 @@ select {
   font: inherit;
   font-size: 0.875rem;
   line-height: inherit;
-  padding: 0.5rem;
+  padding: 8px;
   color: var(--text-color);
   background-color: var(--bg-color-teritary);
   border: var(--borders);
@@ -422,7 +422,7 @@ input {
   border: var(--borders);
   border-radius: 8px;
   background-color: var(--bg-color-primary);
-  padding: 0.5rem;
+  padding: 8px;
 }
 search form {
   display: flex;
@@ -470,7 +470,7 @@ textarea {
   border: var(--borders);
   border-radius: 8px;
   background-color: var(--bg-color-primary);
-  padding: 0.5rem;
+  padding: 8px;
   resize: vertical;
   overflow-wrap: break-word;
 }
@@ -490,8 +490,8 @@ textarea {
   right: 0;
   font-size: 1rem;
   font-weight: 700;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 40px;
+  height: 40px;
   line-height: 1;
   background-color: transparent;
 }
@@ -511,7 +511,7 @@ pre {
   background-color: var(--bg-color-primary);
   border: var(--borders);
   border-radius: 8px;
-  padding: 1rem;
+  padding: 16px;
 }
 dialog {
   overflow: hidden;
@@ -544,7 +544,7 @@ dialog.closing {
   animation: dialog-close 0.2s ease-in forwards;
 }
 dialog.windowlike {
-  width: 48rem;
+  width: 768px;
 }
 .dialog-header {
   position: sticky;
@@ -563,7 +563,7 @@ dialog.windowlike {
   border-bottom: none;
 }
 .dialog-content {
-  padding: 1rem;
+  padding: 16px;
   max-height: 80vh;
   overflow-y: auto;
 }
@@ -577,13 +577,13 @@ dialog.windowlike {
   margin-bottom: 1rem;
 }
 .dialog-footer {
-  padding: 1rem;
+  padding: 16px;
 }
 .dialog-icon {
   margin-right: 1rem;
 }
 .card {
-  padding: 1rem;
+  padding: 16px;
   border-radius: 24px;
   background-color: var(--bg-color-secondary);
   border: var(--borders);
@@ -591,7 +591,7 @@ dialog.windowlike {
 .link-button {
   font-size: 0.875rem;
   display: inline-block;
-  padding: 0.5rem;
+  padding: 8px;
   color: var(--text-color) !important;
   border: var(--borders);
   text-decoration: none;
@@ -627,7 +627,7 @@ dialog.windowlike {
   pointer-events: none;
 }
 .info {
-  padding-left: 1.25rem;
+  padding-left: 20px;
   list-style-type: none;
 }
 .home-page-header {
