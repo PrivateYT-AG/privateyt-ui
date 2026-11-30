@@ -119,9 +119,6 @@ header button {
   background-color: unset;
   padding: 4px 8px;
 }
-header button:active {
-  transform: none !important;
-}
 header .link-button {
   padding: 4px 8px;
 }
@@ -273,9 +270,6 @@ summary:active {
   display: inline-block;
   margin-left: 8px;
   line-height: 0.8;
-}
-.dropdown-btn:active {
-  transform: none !important;
 }
 .dropdown-menu {
   margin: 0;
@@ -721,5 +715,21 @@ input:checked + .slider:before {
   }
   .dialog-content {
     min-height: 90%;
+  }
+}
+@media (pointer: coarse) {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button,
+  select {
+    min-width: 48px;
+    min-height: 48px;
+  }
+  button {
+    transition: transform 0.1s ease-out !important;
+  }
+  button:not(:disabled):active {
+    transform: scale(0.97);
   }
 }
