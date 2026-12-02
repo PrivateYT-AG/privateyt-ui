@@ -27,8 +27,8 @@
   --active-link-color:  #cc3300;
 
   --borders: 2px solid var(--border-color);
-  --shadows-1: 0 2px 8px  #0006;
-  --shadows-2: 0 4px 16px #0006;
+  --shadows-1: 2px 2px 4px  #0006;
+  --shadows-2: 4px 4px 16px #0006;
 
   --hover-color-mix: color-mix(in srgb, var(--accent-color), #fff 25%);
   --active-color-mix: color-mix(in srgb, var(--accent-color), #000 20%);
