@@ -117,6 +117,7 @@ header > .right-side {
 }
 header button {
   background-color: unset;
+  border: var(--borders);
   padding: 4px 8px;
 }
 header .link-button {
@@ -361,7 +362,7 @@ button {
   padding: 8px;
   color: var(--text-color);
   background-color: var(--bg-color-teritary);
-  border: var(--borders);
+  border: none;
   border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.2s ease-out, border 0.2s ease-out;
@@ -393,7 +394,7 @@ select {
   padding: 8px;
   color: var(--text-color);
   background-color: var(--bg-color-teritary);
-  border: var(--borders);
+  border: none;
   border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.2s ease-out;
@@ -421,31 +422,31 @@ input {
 search form {
   display: flex;
 }
-input.search {
+input[type=search] {
   width: 100%;
 }
-input.checkbox {
+input[type=checkbox] {
   cursor: pointer;
   margin: 0;
-  width: 1rem;
-  height: 1rem;
+  width: 16px;
+  height: 16px;
 }
-input.radio {
+input[type=radio] {
   cursor: pointer;
   margin: 0;
-  width: 1rem;
-  height: 1rem;
+  width: 16px;
+  height: 16px;
 }
-input.range {
+input[type=range] {
   padding: 0;
   margin: 0;
   border: none;
   cursor: pointer;
 }
-input.range:focus {
+input[type=range]:focus {
   outline: none;
 }
-input.range:active {
+input[type=range]:active {
   cursor: ew-resize;
 }
 .color-picker {
@@ -453,7 +454,7 @@ input.range:active {
   padding: 0;
   margin: 0;
   border: none;
-  height: 1.5rem;
+  height: 16px;
 }
 textarea {
   width: 100%;
