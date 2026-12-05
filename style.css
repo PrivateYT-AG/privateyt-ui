@@ -27,8 +27,8 @@
   --active-link-color:  #cc3300;
 
   --borders: 2px solid var(--border-color);
-  --shadows-1: 2px 2px 4px  #0006;
-  --shadows-2: 4px 4px 16px #0006;
+  --shadows-1: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  --shadows-2: 4px 4px 8px rgba(0, 0, 0, 0.1);
 
   --hover-color-mix: color-mix(in srgb, var(--accent-color), #fff 25%);
   --active-color-mix: color-mix(in srgb, var(--accent-color), #000 20%);
@@ -726,6 +726,11 @@ input:checked + .slider:before {
   select {
     min-width: 48px;
     min-height: 48px;
+  }
+  input[type=checkbox],
+  input[type=radio] {
+    min-width: 32px;
+    min-height: 32px;
   }
   button {
     transition: transform 0.1s ease-out !important;
