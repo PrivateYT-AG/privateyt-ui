@@ -84,6 +84,10 @@ dropdownBtns.forEach(btn => {
     }
   });
 
+  menu.addEventListener('click', () => {
+    menu.classList.remove('show');
+  });
+
   items.forEach((item, index) => {
     item.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowDown') {
